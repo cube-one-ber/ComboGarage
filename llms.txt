@@ -1,0 +1,6 @@
+# Combo Garage
+> Search API for Combo Garage.
+
+## Search
+- MCP endpoint: https://efe117d0-1233-4269-8c0a-75a634517318.search.ai.cloudflare.com/mcp
+- Search endpoint: https://efe117d0-1233-4269-8c0a-75a634517318.search.ai.cloudflare.com/search
